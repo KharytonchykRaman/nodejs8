@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>create message</title>
+    <script defer src="/js/control.js"></script>
+</head>
+<body>
+    <form id="create-form">
+        <input type="checkbox" id="createCompleted">
+        <label for="createCompleted">todo completed</label>
+        <input type="text" placeholder="todo title" id="createTitle">
+        <button id="createTodo">createTodo</button>
+    </form>
+
+    <form id="edit-form">
+        <input type="numer" id="editId" placeholder="todo id">
+        <input type="checkbox" id="editCompleted">
+        <label for="editCompleted">todo completed</label>
+        <input type="text" placeholder="todo title" id="editTitle">
+        <button id="editTodo">editTodo</button>
+    </form>
+
+    <form id="delete-form">
+        <input type="number" id="deleteId" placeholder="todo id">
+        <button id="deleteTodo">deleteTodo</button>
+    </form>
+    
+    <textarea name="" id="responseText" placeholder="response will be here" readonly></textarea>
+    <a href="/">go back to todo list</a>
+</body>
+</html>
