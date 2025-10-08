@@ -19,7 +19,7 @@ const getRouter = (req, res) => {
       postController.getAll(req, res);
       break;
 
-    case "/api/posts/123  ":
+    case "/api/posts/123":
       const { id } = parsedUrl.query;
       postController.getPostInfo(req, res, id);
       break;

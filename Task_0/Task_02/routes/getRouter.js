@@ -5,7 +5,7 @@ const defaultController = require("../controllers/defaultController");
 const todoController = require("../controllers/todoController");
 
 const getRouter = (req, res) => {
-  const parsedUrl = url.parse(req.url, true);
+  const parsedUrl = url.parse(req.url, false);
   switch (parsedUrl.pathname) {
     case "/":
       mainController(req, res);

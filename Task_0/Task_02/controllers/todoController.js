@@ -18,7 +18,7 @@ const create = (req, res) => {
       id: todos[todos.length - 1].id + 1,
       title: clientData.title,
       completed: clientData.completed,
-      timestamp: new Date().toISOString(),
+      createdAt: new Date().toISOString(),
     });
     res.writeHead(200, { "Content-Type": "text/plain" });
     res.end("new todo added!");
