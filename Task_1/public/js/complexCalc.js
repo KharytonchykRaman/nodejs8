@@ -1,8 +1,9 @@
 complexCalcButton.addEventListener("click", async () => {
+  debugger;
   let strsArr = numbers.value.split(" ");
-  strsArr = strsArr.filter(el => el.trim());
+  strsArr = strsArr.filter((el) => el.trim());
   const numbersArr = strsArr.map(Number);
-  if (numbersArr.find((el) => !Number.isFinite(el))) {
+  if (isNaN(numbersArr.find((el) => !Number.isFinite(el)))) {
     responseText.value = "incorrect input!!!";
   } else {
     const response = await fetch("/complex-calc", {
