@@ -17,7 +17,7 @@ const handler = (req, res) => {
       break;
 
     default:
-      res.writeHead(500, { "Content-Type": "text/plain" });
+      res.writeHead(404, { "Content-Type": "text/plain" });
       res.end("Error: incorrect method");
       break;
   }

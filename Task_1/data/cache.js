@@ -1,3 +1,6 @@
-const cache = [];
+const cache = {
+  calc: [],
+  comlexCalc: [],
+};
 
 module.exports = cache;

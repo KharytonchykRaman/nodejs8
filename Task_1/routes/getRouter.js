@@ -1,4 +1,7 @@
+const fs = require("fs");
+const path = require("path");
 const defaultController = require("../controllers/defaultController");
+const historyController = require("../controllers/historyController");
 
 const getRouter = (req, res) => {
   switch (req.url) {
@@ -15,7 +18,13 @@ const getRouter = (req, res) => {
       break;
 
     case "/complex-calc":
-      fs.createReadStream(path.join(__dirname, "..", "public", "html", "coplexCalc.html")).pipe(res);
+      fs.createReadStream(path.join(__dirname, "..", "public", "html", "complexCalc.html")).pipe(
+        res
+      );
+      break;
+
+    case "/history":
+      historyController.getHistory(req,res);
       break;
 
     default:
